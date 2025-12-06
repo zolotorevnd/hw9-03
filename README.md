@@ -26,8 +26,6 @@
 
 <img src = "img/add_items.png" width = 100%>
 
-<img src = "img/latest_data.png" width = 100%>
-
 ### Задание 2
 
 Добавьте в Zabbix два хоста и задайте им имена <фамилия и инициалы-1> и <фамилия и инициалы-2>. Например: ivanovii-1 и ivanovii-2.
@@ -63,6 +61,8 @@
 ### Решение 2-3
 
 <img src = "img/add_hosts.png" width = 100%>
+
+<img src = "img/latest_data.png" width = 100%>
 
 ### Задание 4
 
